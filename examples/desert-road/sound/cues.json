@@ -1,0 +1,179 @@
+{
+ "target_lufs": -14,
+ "ceiling_db": -1,
+ "buses": {
+  "engine": {
+   "lufs": -17,
+   "density": 0.15,
+   "echo": 0.04,
+   "auto": [
+    [
+     0,
+     -9
+    ],
+    [
+     1.9,
+     -1
+    ],
+    [
+     2.0,
+     2
+    ],
+    [
+     3.95,
+     2
+    ],
+    [
+     4.02,
+     -7
+    ],
+    [
+     4.75,
+     -1
+    ],
+    [
+     4.96,
+     2
+    ],
+    [
+     5.3,
+     -3
+    ],
+    [
+     6,
+     -11
+    ]
+   ]
+  },
+  "road": {
+   "lufs": -21,
+   "auto": [
+    [
+     0,
+     -9
+    ],
+    [
+     1.98,
+     -2
+    ],
+    [
+     2.02,
+     1
+    ],
+    [
+     3.98,
+     1
+    ],
+    [
+     4.02,
+     -12
+    ],
+    [
+     4.8,
+     -6
+    ],
+    [
+     6,
+     -12
+    ]
+   ]
+  },
+  "pass": {
+   "lufs": -9,
+   "window": [
+    4.75,
+    5.2
+   ],
+   "density": 0.2,
+   "echo": 0.05
+  },
+  "air": {
+   "lufs": -38
+  }
+ },
+ "cues": [
+  {
+   "bus": "engine",
+   "at": 0,
+   "file": "assets/sound/acceleration.wav",
+   "from": 0.2,
+   "dur": 2.1,
+   "rate": 0.82,
+   "align": false,
+   "fade_in": 0.05,
+   "fade_out": 0.12
+  },
+  {
+   "bus": "engine",
+   "at": 1.96,
+   "file": "assets/sound/acceleration.wav",
+   "from": 0.85,
+   "dur": 2.06,
+   "rate": 0.92,
+   "align": false,
+   "fade_in": 0.04,
+   "fade_out": 0.06
+  },
+  {
+   "bus": "engine",
+   "at": 3.98,
+   "file": "assets/sound/acceleration.wav",
+   "from": 0.9,
+   "dur": 1.0,
+   "rate": 0.98,
+   "align": false,
+   "fade_in": 0.04,
+   "fade_out": 0.1,
+   "pan": -0.4,
+   "pan_to": 0
+  },
+  {
+   "bus": "engine",
+   "at": 4.92,
+   "file": "assets/sound/acceleration.wav",
+   "from": 1.7,
+   "dur": 1.08,
+   "rate": 0.8,
+   "align": false,
+   "fade_in": 0.05,
+   "fade_out": 0.35,
+   "pan": 0.1,
+   "pan_to": 0.5
+  },
+  {
+   "bus": "road",
+   "at": 0,
+   "file": "assets/sound/3099.flac",
+   "from": 48,
+   "dur": 6,
+   "align": false,
+   "lo": 90,
+   "hi": 5000,
+   "fade_in": 0.2,
+   "fade_out": 0.5,
+   "wide": true
+  },
+  {
+   "bus": "pass",
+   "at": 3.71,
+   "file": "assets/sound/2989.flac",
+   "from": 9.5,
+   "dur": 2.28,
+   "align": false,
+   "fade_in": 0.5,
+   "fade_out": 0.7,
+   "wide": true
+  },
+  {
+   "bus": "air",
+   "at": 0,
+   "file": "assets/sound/2989.flac",
+   "from": 0.5,
+   "dur": 6,
+   "align": false,
+   "fade_in": 0.1,
+   "fade_out": 0.4,
+   "wide": true
+  }
+ ]
+}

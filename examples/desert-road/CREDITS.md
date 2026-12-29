@@ -1,0 +1,13 @@
+- Asphalt 02, by Rob Tuytel, https://polyhaven.com/a/asphalt_02, CC0
+- Gravelly Sand, by Dario Barresi, https://polyhaven.com/a/gravelly_sand, CC0
+- Goegap Road, by Greg Zaal, James Ray Cock, https://polyhaven.com/a/goegap_road, CC0
+- Searsia Burchellii, by James Ray Cock, Jenelle van Heerden, https://polyhaven.com/a/searsia_burchellii, CC0
+- Searsia Lucida, by James Ray Cock, Jenelle van Heerden, https://polyhaven.com/a/searsia_lucida, CC0
+- Othonna Cerarioides, by James Ray Cock, Jenelle van Heerden, https://polyhaven.com/a/othonna_cerarioides, CC0
+- Dry Branches Medium 01, by Rico Cilliers, https://polyhaven.com/a/dry_branches_medium_01, CC0
+- Namaqualand Boulder 02, by Greg Zaal, Rico Cilliers, https://polyhaven.com/a/namaqualand_boulder_02, CC0
+- Namaqualand Boulder 03, by Jenelle van Heerden, Dario Barresi, https://polyhaven.com/a/namaqualand_boulder_03, CC0
+- Quiver Tree 01, by James Ray Cock, Dario Barresi, Rico Cilliers, https://polyhaven.com/a/quiver_tree_01, CC0
+- Quiver Tree 02, by Dario Barresi, Rico Cilliers, https://polyhaven.com/a/quiver_tree_02, CC0
+- Car Concept (glTF Sample Assets), by Eric Chadwick / Darmstadt Graphics Group, based on a public domain model by Unity Fan, https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept, CC BY 4.0; changed: logos and plate hidden, dust added, wheels straightened
+- Acceleration Aston Martin (0600), Car passing 50 km/h #5 (2989), Car interior 50 km/h (3099), by Joseph Sardin, https://bigsoundbank.com, CC0
